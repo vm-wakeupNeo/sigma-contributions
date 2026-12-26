@@ -1,32 +1,27 @@
-# Sigma Contributions
+# sigma-contributions
 
-Documentation of my contributions to [SigmaHQ/sigma](https://github.com/SigmaHQ/sigma), the main Sigma detection rule repository.
+## Description
 
-Each contribution has its own folder, named after the upstream pull request number, with a detailed write-up: the problem, the technical context, what changed, maintainer feedback, and what I learned. Every folder links directly to the original pull request so the contribution can be verified upstream.
+This repository documents my contributions to [SigmaHQ/sigma](https://github.com/SigmaHQ/sigma), the main Sigma detection rule repository.
 
-## Contributions
+Sigma is a generic signature format for SIEM systems: rules written in Sigma can be converted to the query languages of many security platforms, which makes SigmaHQ/sigma a shared, community-maintained detection knowledge base used by detection engineers and SOC teams worldwide.
 
-| Pull request | Contribution | Status | Write-up |
-|---|---|---|---|
-| [#6226](https://github.com/SigmaHQ/sigma/pull/6226) | Improve the description and false-positive guidance of `Sysmon File Executable Creation Detected` | Merged, 3 September 2026 | [pr-6226](pr-6226/) |
+## How the contributions are organized
 
-## How this repository is organized
+Each contribution has its own folder, named after the number of the upstream pull request.
 
-```text
-sigma-contributions/
-├── README.md        <- this index
-└── pr-6226/
-    └── README.md    <- detailed documentation of the contribution
-```
+Inside every folder there is a detailed write-up of the contribution, covering:
 
-New contributions will be added as new `pr-<number>/` folders, following the same structure:
+- the problem that started it;
+- the technical context behind the rule involved;
+- what was changed and why;
+- the feedback received during review and how the proposal evolved;
+- what I learned from the process.
 
-- summary and links to the upstream pull request and rule;
-- background and technical context;
-- what changed and why;
-- review feedback and how the proposal evolved;
-- lessons learned.
+Every write-up also links directly to the original pull request and to the rule upstream, so each contribution can be verified at the source.
 
-## About Sigma
+## Why document them here
 
-Sigma is a generic signature format for SIEM systems. Rules written in Sigma can be converted to the query languages of many security platforms, which makes SigmaHQ/sigma a shared, community-maintained detection knowledge base used by detection engineers and SOC teams worldwide.
+A merged pull request shows the final change, but not the reasoning behind it: the false positive that triggered it, the first approach that did not work, or the maintainer feedback that improved it.
+
+This repository keeps that full story in one place, contribution by contribution, as a record of my growth in detection engineering.
