@@ -2,15 +2,13 @@
 
 ## Improve the description of `Sysmon File Executable Creation Detected`
 
-| Field | Detail |
-|---|---|
-| Upstream repository | [SigmaHQ/sigma](https://github.com/SigmaHQ/sigma) |
-| Pull request | [#6226 — docs: improve description of `Sysmon File Executable Creation Detected`](https://github.com/SigmaHQ/sigma/pull/6226) |
-| Status | **Merged** on 3 September 2026 |
-| Rule | [`rules/windows/sysmon/sysmon_file_executable_detected.yml`](https://github.com/SigmaHQ/sigma/blob/master/rules/windows/sysmon/sysmon_file_executable_detected.yml) |
-| Rule ID | `693a44e9-7f26-4cb6-b787-214867672d3a` |
-| Type | Documentation / false-positive guidance improvement |
-| Related earlier attempt | [PR #6210](https://github.com/SigmaHQ/sigma/pull/6210) (closed, superseded by #6226) |
+- **Upstream repository:** [SigmaHQ/sigma](https://github.com/SigmaHQ/sigma)
+- **Pull request:** [#6226 — docs: improve description of `Sysmon File Executable Creation Detected`](https://github.com/SigmaHQ/sigma/pull/6226)
+- **Status:** **Merged** on 3 September 2026
+- **Rule:** [`rules/windows/sysmon/sysmon_file_executable_detected.yml`](https://github.com/SigmaHQ/sigma/blob/master/rules/windows/sysmon/sysmon_file_executable_detected.yml)
+- **Rule ID:** `693a44e9-7f26-4cb6-b787-214867672d3a`
+- **Type:** Documentation / false-positive guidance improvement
+- **Related earlier attempt:** [PR #6210](https://github.com/SigmaHQ/sigma/pull/6210) (closed, superseded by #6226)
 
 ## Summary
 
@@ -74,13 +72,11 @@ The detection logic itself was not changed. This was a deliberate choice: adding
 
 ## How the contribution evolved
 
-| Date | Step |
-|---|---|
-| 7 August 2026 | Opened [PR #6210](https://github.com/SigmaHQ/sigma/pull/6210), proposing a false-positive fix for SimpleHelp remote support. |
-| 11 August 2026 | PR #6210 closed without merging. |
-| 13 August 2026 | Opened [PR #6226](https://github.com/SigmaHQ/sigma/pull/6226) with a revised approach based on maintainer feedback: document the false-positive behaviour instead of filtering the product. |
-| 14 August 2026 | Maintainer review approved the direction and refined the final wording, generalising the guidance from one product to Sysmon configuration tuning. |
-| 3 September 2026 | PR #6226 merged into SigmaHQ/sigma. |
+- **7 August 2026:** Opened [PR #6210](https://github.com/SigmaHQ/sigma/pull/6210), proposing a false-positive fix for SimpleHelp remote support.
+- **11 August 2026:** PR #6210 closed without merging.
+- **13 August 2026:** Opened [PR #6226](https://github.com/SigmaHQ/sigma/pull/6226) with a revised approach based on maintainer feedback: document the false-positive behaviour instead of filtering the product.
+- **14 August 2026:** Maintainer review approved the direction and refined the final wording, generalising the guidance from one product to Sysmon configuration tuning.
+- **3 September 2026:** PR #6226 merged into SigmaHQ/sigma.
 
 ## Attribution and collaboration
 
